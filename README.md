@@ -1,44 +1,66 @@
+<div align="center">
+
 # 👋 Hey, I'm Nimesh Surve
 
-### Computer Engineering Student | Software Developer | Technology Enthusiast
+**Computer Engineering Student | Software Developer | Technology Enthusiast**
 
-I'm a Computer Engineering student based in Mumbai, India, passionate about software development, emerging technologies, and building meaningful digital experiences.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-portfolio-omega-pied-72.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nimeshsurvegg-lgtm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nimesh-surve)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nimeshsurve)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nimeshsurvegg@gmail.com)
 
-I enjoy transforming ideas into practical solutions through code, exploring new technologies, and developing applications that solve real-world problems. My interests span across software engineering, web development, artificial intelligence, and data-driven applications.
+</div>
 
-- 🎓 Pursuing B.Tech in Computer Engineering.
-- 💻 Interested in Software Development, AI & Emerging Technologies.
+---
+
+### 👨‍💻 About Me
+
+I'm a Computer Engineering student based in **Mumbai, India**, passionate about software development, emerging technologies, and building meaningful digital experiences. I enjoy transforming ideas into practical solutions through code, exploring new technologies, and developing applications that solve real-world problems. My interests span across software engineering, web development, artificial intelligence, and data-driven applications.
+
+- 🎓 Pursuing **B.Tech in Computer Engineering** at Xavier Institute of Engineering, Mumbai.
+- 💻 Interested in **Software Development, AI & Emerging Technologies**.
 - 🚀 Building applications that combine innovation, functionality, and problem-solving.
 - 🧠 Exploring system design, programming fundamentals, and efficient solutions.
 - 🌱 Always learning, experimenting, and improving my technical skills.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Tools
 
-### Programming Languages
+**Programming Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,html,postgres" alt="Languages" />
+</p>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" /> \</p>
+**Frontend & Interactive Web**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,js,react,ts,threejs,wordpress" alt="Frontend" />
+</p>
 
-### Frontend Development
+**Backend, Databases & DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,supabase,sqlite,postgres,docker" alt="Backend" />
+</p>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
-
-### Backend & Database
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=supabase](https://skillicons.dev/icons?i=supabase)" /> \</p>
-
-### Libraries & Frameworks
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=chartjs,leaflet](https://skillicons.dev/icons?i=chartjs,leaflet)" /> \</p>
-
-### Development Tools & Platforms
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=vscode,git,github,vercel,linux](https://skillicons.dev/icons?i=vscode,git,github,vercel,linux)" /> \</p>
+**Development Tools & Platforms**
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,vercel,linux" alt="Tools" />
+</p>
 
 ---
 
-## 📚 Currently Learning & Exploring
+### 🚀 Featured Projects
+
+| Project | Highlights | Links |
+| :--- | :--- | :--- |
+| **Aegis – Sustainable Enviro**<br>*(Pixxel 2.0 Hackathon — 9th Place Tied)* | Environmental intelligence platform featuring Three.js WebGL 3D digital twins, Digital Green Passport, Recycling Discovery Map, EcoScan AI, and a Sustainability Game Zone. | [Repo](https://github.com/nimeshsurvegg-lgtm/aegis-sustainable-enviro) • [Live](https://nimeshsurvegg-lgtm.github.io/aegis-sustainable-enviro/) |
+| **WriteUp Pro – Smart Academic Workspace**<br>*(Hackdevengers 1.0 Hackathon)* | Full-stack academic workspace with JWT role-based access, anti-cheat editor, vector canvas, split-screen rubric grading, and ReportLab A4 PDF exports. | [Repo](https://github.com/nimeshsurvegg-lgtm/writeuppro-antipaste) • [Live](https://nimeshsurvegg-lgtm.github.io/writeuppro-antipaste/) |
+| **3D Interactive Developer Portfolio** | Gamified developer portfolio featuring interactive 3D project showcases and strategic visual design. | [Repo](https://github.com/nimeshsurvegg-lgtm/personal-portfolio) • [Live](https://personal-portfolio-omega-pied-72.vercel.app/) |
+
+---
+
+### 📚 Currently Learning & Exploring
 
 - **Data Structures & Algorithms** — Strengthening problem-solving abilities and programming fundamentals.
 - **Artificial Intelligence & Machine Learning** — Exploring intelligent systems and practical AI applications.
@@ -48,24 +70,19 @@ I enjoy transforming ideas into practical solutions through code, exploring new 
 
 ---
 
-## 📊 GitHub Statistics
+### 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=nimeshsurvegg-lgtm&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=nimeshsurvegg-lgtm\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nimeshsurvegg-lgtm&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nimeshsurvegg-lgtm\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=nimeshsurvegg-lgtm&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=nimeshsurvegg-lgtm\&theme=tokyonight\&hide_border=true)" width="65%" /> \</p>
-
----
-
-## 🌐 Connect With Me
-
-\<p align="center">   \<a href="[https://nimesh-surve-portfolio.vercel.app/](https://nimesh-surve-portfolio.vercel.app/)" target="\_blank">     \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://github.com/nimeshsurvegg-lgtm](https://github.com/nimeshsurvegg-lgtm)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/nimesh-surve](https://linkedin.com/in/nimesh-surve)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/nimeshsurve](https://instagram.com/nimeshsurve)" target="\_blank">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="mailto\:nimeshsurvegg\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nimeshsurvegg-lgtm&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nimeshsurvegg-lgtm&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=nimeshsurvegg-lgtm&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak" />
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Turning curiosity into code, ideas into innovation, and challenges into opportunities."\</i>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+<div align="center">
+  <i>"Turning curiosity into code, ideas into innovation, and challenges into opportunities."</i>
+  <br/><br/>
+  ⭐ <b>Thanks for visiting my profile!</b>
+</div>
