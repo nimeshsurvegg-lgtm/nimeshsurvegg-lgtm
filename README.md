@@ -40,7 +40,7 @@ I'm a Computer Engineering student based in **Mumbai, India**, passionate about 
 
 **Backend, Databases & DevOps**
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,supabase,sqlite,postgres,docker" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=fastapi,supabase,sqlite" alt="Backend" />
 </p>
 
 **Development Tools & Platforms**
@@ -73,8 +73,10 @@ I'm a Computer Engineering student based in **Mumbai, India**, passionate about 
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nimeshsurvegg-lgtm&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nimeshsurvegg-lgtm&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nimeshsurvegg-lgtm&theme=tokyonight" width="85%" alt="GitHub Profile Summary" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nimeshsurvegg-lgtm&theme=tokyonight" height="165" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nimeshsurvegg-lgtm&theme=tokyonight" height="165" alt="Most Commit Language" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=nimeshsurvegg-lgtm&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak" />
 </div>
