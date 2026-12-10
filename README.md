@@ -5,11 +5,8 @@
 **Computer Engineering Student | Software Developer | Technology Enthusiast**
 
 <p>
-  <a href="https://personal-portfolio-omega-pied-72.vercel.app/" target="_blank">
+  <a href="https://nimesh-surve-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/nimeshsurvegg-lgtm" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://linkedin.com/in/nimesh-surve" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
