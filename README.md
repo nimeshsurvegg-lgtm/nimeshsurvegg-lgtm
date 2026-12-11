@@ -16,8 +16,6 @@
 
 <!-- Live Profile Views & Social Badges -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nimeshsurvegg-lgtm&label=PROFILE+VIEWS&color=0284c7&style=for-the-badge" alt="Profile Views" />
-  <a href="https://nimesh-surve-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Website-090d16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/nimesh-surve" target="_blank">
