@@ -14,7 +14,7 @@
 
 <br/>
 
-<!-- Live Profile Views & Social Badges -->
+<!--  Social Badges -->
 <div align="center">
     <a href="https://nimesh-surve-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Website-090d16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
@@ -44,7 +44,7 @@
 <!-- ========================================================= -->
 <h2 align="center">👨‍💻 About Me</h2>
 
-<img align="right" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Animated Developer Coding" />
+<img align="right" width="320" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3QzN3djbTM0NDVtMzRkaWo2NnVjbmF5OWhjYTF6bXp0dnJtazEyZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dWesBcTLavkZuG35MI/giphy.gif" alt="Animated Developer Coding" />
 
 I'm a Computer Engineering student based in **Mumbai, India**, passionate about software development, emerging technologies, and building meaningful digital experiences. I enjoy transforming ideas into practical solutions through code, exploring new technologies, and developing applications that solve real-world problems.
 
