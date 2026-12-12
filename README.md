@@ -143,10 +143,7 @@ I'm a Computer Engineering student based in **Mumbai, India**, passionate about 
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=nimeshsurvegg-lgtm&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak" />
   <br/><br/>
-  <!-- Alternative: Ashutosh's Railway / Vercel fallback -->
-<img src="https://github-readme-activity-graph.cyclic.app/graph?username=nimeshsurvegg-lgtm&theme=tokyo-night&hide_border=true&area=true" width="90%" alt="GitHub Activity Graph" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nimeshsurvegg-lgtm&theme=tokyo-night&hide_border=true&area=true" width="90%" alt="GitHub Activity Graph" />
-</div>
+  
 
 <br/>
 
